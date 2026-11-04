@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Jika Anda menggunakan edisi Bahasa Indonesia ini, kutip karya asli dan rekaman edisi lengkap."
+message: "Jika Anda menggunakan edisi Bahasa Indonesia ini, kutip karya asli dan edisi ini beserta versinya."
 title: "Bidang Euklides dan Kerabatnya: Sebuah Pengantar Minimalis"
 type: book
 authors:
@@ -8,8 +8,7 @@ authors:
 version: "2026.08.25-complete-course-a11y-ch20-portable"
 date-released: 2026-08-25
 license: CC-BY-SA-4.0
-doi: 10.5281/zenodo.22102628
-url: "https://doi.org/10.5281/zenodo.22102628"
+url: "https://github.com/KokunoYumeto/bidang-euklides-dan-kerabatnya-id"
 preferred-citation:
   type: book
   title: "Bidang Euklides dan Kerabatnya: Sebuah Pengantar Minimalis"
@@ -17,4 +16,3 @@ preferred-citation:
     - family-names: Petrunin
       given-names: Anton
   year: 2026
-  doi: 10.5281/zenodo.22102628

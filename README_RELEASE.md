@@ -10,8 +10,7 @@ Tag: `2026.08.25-complete-course-a11y-ch20-portable`
 Rilis CC BY-SA 4.0 ini memuat keseluruhan 20 bab buku sumber, pendamping
 orisinal enam unit, seluruh solusi dan bahan penguasaan, HTML/EPUB lengkap,
 empat pemeriksaan kumulatif, dua capstone, manifest, checksum, serta paket
-sumber/backend yang dapat dilanjutkan. DOI:
-<https://doi.org/10.5281/zenodo.22102628>.
+sumber/backend yang dapat dilanjutkan.
 
 Sumber resmi dipatok pada commit
 `0b0858e1e985f4c8dadbb6075ae9e095cd4a8981`; saksi terbit adalah arXiv
@@ -23,8 +22,7 @@ Tag: `2026.08.29-unit001-022`
 
 Rilis ini memuat *Buku Kerja Geometri Dua Dimensi* Unit 001–022. Narasinya
 berlisensi CC BY-NC-SA 4.0 dan lapisan bangunnya GPL-2.0, sehingga tidak
-digabung atau dilisensikan ulang sebagai bagian kursus utama. DOI:
-<https://doi.org/10.5281/zenodo.22151703>.
+digabung atau dilisensikan ulang sebagai bagian kursus utama.
 
 Manifest dan berkas checksum pada masing-masing rilis adalah inventaris
 normatif. Pembaca HTML lengkap tersedia melalui GitHub Pages pada
