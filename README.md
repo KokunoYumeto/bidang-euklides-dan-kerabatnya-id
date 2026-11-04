@@ -21,7 +21,7 @@ Kursus utama lengkap: seluruh 20 bab, pendamping, solusi, dan bahan penguasaan. 
 
 - [Pembaca HTML lengkap](https://kokunoyumeto.github.io/bidang-euklides-dan-kerabatnya-id/): urutan semantik, MathML,
   deskripsi gambar, dan tautan stabil.
-- [PDF utama lengkap](output/BIDANG_EUKLIDES_DAN_KERABATNYA_ID_SPINE_COMPLETE.pdf).
+- [PDF utama lengkap](https://github.com/KokunoYumeto/bidang-euklides-dan-kerabatnya-id/releases/download/2026.08.25-complete-course-a11y-ch20-portable/BIDANG_EUKLIDES_DAN_KERABATNYA_ID_SPINE_COMPLETE.pdf).
 - [Rilis kursus lengkap](https://github.com/KokunoYumeto/bidang-euklides-dan-kerabatnya-id/releases/tag/2026.08.25-complete-course-a11y-ch20-portable):
   semua pembaca, manifest, checksum, dan paket sumber/backend.
 - [Buku kerja geometri dua dimensi, Unit 001–022](https://github.com/KokunoYumeto/bidang-euklides-dan-kerabatnya-id/releases/tag/2026.08.29-unit001-022):
