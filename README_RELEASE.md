@@ -5,12 +5,14 @@ hak komponennya.
 
 ## Kursus utama
 
-Tag: `2026.08.25-complete-course-a11y-ch20-portable`
+Tag: `2026.12.11-complete-course`
 
-Rilis CC BY-SA 4.0 ini memuat keseluruhan 20 bab buku sumber, pendamping
-orisinal enam unit, seluruh solusi dan bahan penguasaan, HTML/EPUB lengkap,
-empat pemeriksaan kumulatif, dua capstone, manifest, checksum, serta paket
-sumber/backend yang dapat dilanjutkan.
+Rilis ini memuat keseluruhan 20 bab buku sumber, pendamping orisinal enam unit,
+seluruh solusi dan bahan penguasaan, HTML/EPUB lengkap, empat pemeriksaan
+kumulatif, dua capstone, manifest, checksum, serta paket sumber/backend yang
+dapat dilanjutkan. Terjemahan dan volume solusi Bab 1–20 berlisensi
+CC BY-SA 4.0; pendamping beserta solusinya, pemeriksaan kumulatif, dan capstone
+didedikasikan ke domain publik dengan CC0 1.0.
 
 Sumber resmi dipatok pada commit
 `0b0858e1e985f4c8dadbb6075ae9e095cd4a8981`; saksi terbit adalah arXiv
