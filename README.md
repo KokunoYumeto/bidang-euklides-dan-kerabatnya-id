@@ -54,7 +54,9 @@ lisensinya belum cukup, log mentah, cache, jalur lokal, atau kredensial; rincian
 
 Terjemahan kursus utama dan volume solusi Bab 1–20, yang memuat soal-soal buku, tersedia menurut
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), mengikuti karya asli; atribusi dan ShareAlike tetap
-wajib. Pendamping enam unit beserta solusi dan bahan penguasaannya, empat pemeriksaan kumulatif, dua capstone, dan
-suplemen luring dalam pembaca HTML ditulis oleh AI dan didedikasikan ke domain publik dengan
+wajib. Butir uji penguasaan dalam volume itu yang merupakan soal baru, bukan pernyataan ulang latihan Petrunin,
+beserta kunci dan rubriknya, ditulis oleh AI dan didedikasikan ke domain publik dengan CC0 1.0. Pendamping enam unit
+beserta solusi dan bahan penguasaannya, empat pemeriksaan kumulatif, dua capstone, dan suplemen luring dalam pembaca
+HTML ditulis oleh AI dan didedikasikan ke domain publik dengan
 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Hak komponen lain tidak digeneralisasi. Lihat
 [LICENSE.md](LICENSE.md).

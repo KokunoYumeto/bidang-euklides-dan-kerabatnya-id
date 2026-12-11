@@ -12,7 +12,10 @@ seluruh solusi dan bahan penguasaan, HTML/EPUB lengkap, empat pemeriksaan
 kumulatif, dua capstone, manifest, checksum, serta paket sumber/backend yang
 dapat dilanjutkan. Terjemahan dan volume solusi Bab 1–20 berlisensi
 CC BY-SA 4.0; pendamping beserta solusinya, pemeriksaan kumulatif, dan capstone
-didedikasikan ke domain publik dengan CC0 1.0.
+didedikasikan ke domain publik dengan CC0 1.0. Butir uji penguasaan dalam
+volume solusi itu yang merupakan soal baru, bukan pernyataan ulang latihan
+Petrunin, beserta kunci dan rubriknya, ditulis oleh AI dan didedikasikan ke
+domain publik dengan CC0 1.0.
 
 Sumber resmi dipatok pada commit
 `0b0858e1e985f4c8dadbb6075ae9e095cd4a8981`; saksi terbit adalah arXiv
